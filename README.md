@@ -16,7 +16,27 @@
 [![Meta AI](https://img.shields.io/badge/Meta_AI-Muse_Spark_%2B_Llama_3.1-0668E1?style=for-the-badge&logo=meta&logoColor=white)](docs/muse-prompts/README.md)
 [![License: MIT](https://img.shields.io/badge/License-MIT-F59E0B?style=for-the-badge)](LICENSE)
 
-[**Launch Post (LinkedIn)**](https://www.linkedin.com/posts/meet-rabadiya-073-rmdu_metaai-metaglobalaihackathon-artificialintelligence-ugcPost-7523954334313922560-b4JE/) · [**Product Showcase (LinkedIn)**](https://lnkd.in/p/dbr4g4Ek) · [**Architecture Guide**](docs/design/ARCHITECTURE.md) · [**Safety Case**](docs/validation/SAFETY_CASE.md) · [**Benchmark Ledger**](docs/validation/RESULTS.md) · [**API Contract**](docs/design/API.md) · [**Limitations**](docs/validation/LIMITATIONS.md)
+[**Watch Demo Video (2:43)**](https://github.com/rabadiyameet073/urbanflow-traffic-intelligence/releases/download/v1.0.0-demo/UrbanFlow-AI-Walkthrough-720p.mp4) · [**Launch Post (LinkedIn)**](https://www.linkedin.com/posts/meet-rabadiya-073-rmdu_metaai-metaglobalaihackathon-artificialintelligence-ugcPost-7523954334313922560-b4JE/) · [**Product Showcase (LinkedIn)**](https://lnkd.in/p/dbr4g4Ek) · [**Architecture Guide**](docs/design/ARCHITECTURE.md) · [**Safety Case**](docs/validation/SAFETY_CASE.md) · [**Benchmark Ledger**](docs/validation/RESULTS.md) · [**API Contract**](docs/design/API.md) · [**Limitations**](docs/validation/LIMITATIONS.md)
+
+</div>
+
+<br />
+
+<div align="center">
+
+### Live Platform Walkthrough & Emergency Preemption Demo
+
+<a href="https://github.com/rabadiyameet073/urbanflow-traffic-intelligence/releases/download/v1.0.0-demo/UrbanFlow-AI-Walkthrough-720p.mp4" title="Click to watch the full 2:43 UrbanFlow AI HD walkthrough">
+  <img src="docs/assets/demo-preview.gif" alt="UrbanFlow AI — Adaptive Traffic Intelligence & Emergency Preemption Demo Preview" width="880" />
+</a>
+
+<br />
+
+[![Watch Full 2:43 Walkthrough (MP4)](https://img.shields.io/badge/%E2%96%B6%EF%B8%8F_Watch_Full_Demo_(2%3A43_HD_MP4)-0EA5E9?style=for-the-badge)](https://github.com/rabadiyameet073/urbanflow-traffic-intelligence/releases/download/v1.0.0-demo/UrbanFlow-AI-Walkthrough-720p.mp4)
+[![LinkedIn Launch Post](https://img.shields.io/badge/LinkedIn-Launch_Post-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/posts/meet-rabadiya-073-rmdu_metaai-metaglobalaihackathon-artificialintelligence-ugcPost-7523954334313922560-b4JE/)
+[![LinkedIn Product Showcase](https://img.shields.io/badge/LinkedIn-Product_Showcase-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://lnkd.in/p/dbr4g4Ek)
+
+<p><em>Click the preview above to stream or download the full <strong>2:43 HD walkthrough</strong> (<a href="https://github.com/rabadiyameet073/urbanflow-traffic-intelligence/releases/tag/v1.0.0-demo">GitHub Release <code>v1.0.0-demo</code></a>) covering the paired Digital Twin, Emergency Ambulance Preemption, Single-Writer Safety Kernel, and Meta AI Copilot.</em></p>
 
 </div>
 
@@ -40,19 +60,11 @@ Every day, commuters lose hours idling at blind, fixed-time traffic relays while
 
 ---
 
-## Product Demo, Visuals & Founder Showcase
+## Visual Architecture & Founder Showcase
 
-### Walkthrough Video & Social Launches
-
+- **Full-Length Walkthrough Video (Hosted on GitHub Releases):** [UrbanFlow-AI-Walkthrough-720p.mp4 (`v1.0.0-demo`)](https://github.com/rabadiyameet073/urbanflow-traffic-intelligence/releases/download/v1.0.0-demo/UrbanFlow-AI-Walkthrough-720p.mp4) · *(Local 4K 60fps master when present: [UrbanFlow AI — Adaptive Traffic Intelligence & Emergency Preemption.mp4](./UrbanFlow%20AI%20%E2%80%94%20Adaptive%20Traffic%20Intelligence%20%26%20Emergency%20Preemption.mp4), excluded from Git via [`.gitignore`](.gitignore))*
 - **Featured LinkedIn Launch Post (Meta Global AI Hackathon):** [Meet Rabadiya — UrbanFlow AI Launch & Technical Walkthrough](https://www.linkedin.com/posts/meet-rabadiya-073-rmdu_metaai-metaglobalaihackathon-artificialintelligence-ugcPost-7523954334313922560-b4JE/)
-- **LinkedIn Showcase & Media Post:** [https://lnkd.in/p/dbr4g4Ek](https://lnkd.in/p/dbr4g4Ek)
-- **Local Full-Length Video Walkthrough (`.mp4`):** [UrbanFlow AI — Adaptive Traffic Intelligence & Emergency Preemption.mp4](./UrbanFlow%20AI%20%E2%80%94%20Adaptive%20Traffic%20Intelligence%20%26%20Emergency%20Preemption.mp4) *(Note: large `.mp4` binaries are excluded from Git tracking via [`.gitignore`](.gitignore) and included in the local workspace distribution; see [`LINKEDIN_POST.md`](LINKEDIN_POST.md) for the distribution kit.)*
-
-<video src="./UrbanFlow%20AI%20%E2%80%94%20Adaptive%20Traffic%20Intelligence%20%26%20Emergency%20Preemption.mp4" controls preload="metadata" width="100%">
-  Your Markdown viewer does not support inline HTML5 video playback. Open <a href="./UrbanFlow%20AI%20%E2%80%94%20Adaptive%20Traffic%20Intelligence%20%26%20Emergency%20Preemption.mp4">UrbanFlow AI — Adaptive Traffic Intelligence &amp; Emergency Preemption.mp4</a> directly.
-</video>
-
-### Visual Architecture & Intersection Twin
+- **LinkedIn Showcase & Distribution Kit:** [https://lnkd.in/p/dbr4g4Ek](https://lnkd.in/p/dbr4g4Ek) · [`LINKEDIN_POST.md`](LINKEDIN_POST.md)
 
 | Live 4-Way 8-Lane Intersection Twin | End-to-End Platform Architecture |
 | :---: | :---: |
