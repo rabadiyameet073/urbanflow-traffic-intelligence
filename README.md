@@ -26,17 +26,21 @@
 
 ### Live Platform Walkthrough & Emergency Preemption Demo
 
-<a href="https://github.com/rabadiyameet073/urbanflow-traffic-intelligence/releases/download/v1.0.0-demo/UrbanFlow-AI-Walkthrough-720p.mp4" title="Click to watch the full 2:43 UrbanFlow AI HD walkthrough">
-  <img src="docs/assets/demo-preview.gif" alt="UrbanFlow AI — Adaptive Traffic Intelligence & Emergency Preemption Demo Preview" width="880" />
+<a href="https://github.com/rabadiyameet073/urbanflow-traffic-intelligence/releases/download/v1.0.0-demo/UrbanFlow-AI-Walkthrough-720p.mp4" title="Click to stream or download the full 2:43 UrbanFlow AI walkthrough with audio">
+  <img src="docs/assets/demo-preview.gif" alt="UrbanFlow AI — Full 0:00 to 2:43 Adaptive Traffic Intelligence & Emergency Preemption Demo Preview" width="880" />
 </a>
 
 <br />
 
-[![Watch Full 2:43 Walkthrough (MP4)](https://img.shields.io/badge/%E2%96%B6%EF%B8%8F_Watch_Full_Demo_(2%3A43_HD_MP4)-0EA5E9?style=for-the-badge)](https://github.com/rabadiyameet073/urbanflow-traffic-intelligence/releases/download/v1.0.0-demo/UrbanFlow-AI-Walkthrough-720p.mp4)
-[![LinkedIn Launch Post](https://img.shields.io/badge/LinkedIn-Launch_Post-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/posts/meet-rabadiya-073-rmdu_metaai-metaglobalaihackathon-artificialintelligence-ugcPost-7523954334313922560-b4JE/)
-[![LinkedIn Product Showcase](https://img.shields.io/badge/LinkedIn-Product_Showcase-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://lnkd.in/p/dbr4g4Ek)
+[![Watch Full 2:43 Walkthrough With Audio (MP4)](https://img.shields.io/badge/%E2%96%B6%EF%B8%8F_Watch_Full_Demo_With_Audio_(2%3A43_MP4)-0EA5E9?style=for-the-badge)](https://github.com/rabadiyameet073/urbanflow-traffic-intelligence/releases/download/v1.0.0-demo/UrbanFlow-AI-Walkthrough-720p.mp4)
+[![Watch on LinkedIn (With Audio)](https://img.shields.io/badge/LinkedIn-Watch_Full_Video_Post-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/posts/meet-rabadiya-073-rmdu_metaai-metaglobalaihackathon-artificialintelligence-ugcPost-7523954334313922560-b4JE/)
+[![LinkedIn Showcase](https://img.shields.io/badge/LinkedIn-Showcase_Link-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://lnkd.in/p/dbr4g4Ek)
 
-<p><em>Click the preview above to stream or download the full <strong>2:43 HD walkthrough</strong> (<a href="https://github.com/rabadiyameet073/urbanflow-traffic-intelligence/releases/tag/v1.0.0-demo">GitHub Release <code>v1.0.0-demo</code></a>) covering the paired Digital Twin, Emergency Ambulance Preemption, Single-Writer Safety Kernel, and Meta AI Copilot.</em></p>
+<p><em>Above is a silent full-arc GIF preview starting from <code>0:00</code> (GitHub README strips audio from inline previews).<br />
+<strong>Watch with full audio &amp; full <code>0:00–2:43</code> HD playback:</strong>
+<a href="https://www.linkedin.com/posts/meet-rabadiya-073-rmdu_metaai-metaglobalaihackathon-artificialintelligence-ugcPost-7523954334313922560-b4JE/">LinkedIn Video Launch Post</a> ·
+<a href="https://lnkd.in/p/dbr4g4Ek">LinkedIn Showcase (<code>lnkd.in/p/dbr4g4Ek</code>)</a> ·
+<a href="https://github.com/rabadiyameet073/urbanflow-traffic-intelligence/releases/download/v1.0.0-demo/UrbanFlow-AI-Walkthrough-720p.mp4">Full HD MP4 with Stereo Audio (<code>v1.0.0-demo</code>)</a></em></p>
 
 </div>
 
